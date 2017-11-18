@@ -1,4 +1,4 @@
-# 恋恋のWIKI主页
+# [恋恋のWIKI主页](https://github.com/Lucky-Koishi/KoishiExAPI/wiki)
 ## NPK/IMG文件结构介绍
 ### NPK文件
 ### IMG文件
