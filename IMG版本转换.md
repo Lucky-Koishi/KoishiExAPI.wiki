@@ -9,9 +9,9 @@
 * 转换结束后，软件界面变为转换后适应的界面。
 ***
 转换前的界面（V2）
-![转换前](https://lucky-koishi.github.io/WIKI_PIC/QQ截图20171118224619.jpg)
+![转换前](https://lucky-koishi.github.io/WIKI_PIC/QQ截图20171118225136.jpg)
 转换后的界面（V4）
-![版本转换对话框](https://lucky-koishi.github.io/WIKI_PIC/QQ截图20171118224619.jpg)
+![版本转换对话框](https://lucky-koishi.github.io/WIKI_PIC/QQ截图20171118225153.jpg)
 ***
 # IMG版本转换效果
 ## 转V2
