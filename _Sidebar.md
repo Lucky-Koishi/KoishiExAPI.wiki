@@ -1,4 +1,7 @@
 # 恋恋のWIKI主页
+## NPK/IMG相关介绍
+* NPK文件
+* IMG文件
 ## EX代码库主页
 * 使用说明
 * KoishiEx实用类
