@@ -1,7 +1,7 @@
 # 恋恋のWIKI主页
 ## NPK/IMG文件结构介绍
-* NPK文件
-* IMG文件
+### NPK文件
+### IMG文件
  * IMGV1
  * IMGV2
  * IMGV4
