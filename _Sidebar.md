@@ -8,7 +8,7 @@
  * IMGV5
  * IMGV6
 ## EX代码库主页
-* 使用说明
+* [使用说明](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/KoishiEx%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
 * KoishiEx实用类
 * KoishiEx辅助类
 * KoishiEx使用范例
