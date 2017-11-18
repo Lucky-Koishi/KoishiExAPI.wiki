@@ -1,4 +1,5 @@
 # 界面构成
+![恋恋のEx兔子版界面](https://lucky-koishi.github.io/WIKI_PIC/QQ%E5%9B%BE%E7%89%8720171118214332.png)
 1. LOGO
 2. 主菜单按钮
 3. 快捷保存按钮
