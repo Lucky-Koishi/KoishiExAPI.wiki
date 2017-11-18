@@ -3,6 +3,7 @@
 # 运行环境
  Windows 7以上版本可以使用。
 # 主要功能
+***
  软件本身含有以下功能：
 * NPK文件解析和修改操作。
 * IMG文件V2、V4、V5、V6的解析、修改操作。
@@ -13,10 +14,15 @@
 * IMG文件V5中DDS图片的编辑。
 * 在含有多个NPK文件的文件夹中搜索含有指定关键词的IMG文件。
 * 纸娃娃系统。
+***
  使用软件可实现的功能：
 * 修改DNF界面资源。
 * 对DNF内的角色的时装进行修改和装饰。
 * 自由修改其他人所分享的补丁，等。
+# 相关页面
+* [功能介绍](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/%E6%81%8B%E6%81%8B%E3%81%AEEx%E5%85%94%E5%AD%90%E7%89%88-%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
+* [界面介绍](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/%E6%81%8B%E6%81%8B%E3%81%AEEx%E5%85%94%E5%AD%90%E7%89%88-%E7%95%8C%E9%9D%A2%E4%B8%8E%E6%93%8D%E4%BD%9C%E8%8F%9C%E5%8D%95)
+* 使用范例
 # 更新履历
 * 有关*更新履历*的内容，请见点击[这里](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/%E6%81%8B%E6%81%8B%E3%81%AEEx%E5%85%94%E5%AD%90%E7%89%88-%E6%9B%B4%E6%96%B0%E5%B1%A5%E5%8E%86)。
 # 软件声明
