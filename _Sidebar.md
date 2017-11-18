@@ -13,8 +13,8 @@
 * KoishiEx辅助类
 * KoishiEx使用范例
 ## [EX兔子版主页](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/%E6%81%8B%E6%81%8B%E3%81%AEEx%E5%85%94%E5%AD%90%E7%89%88)
-* 使用说明
 * 功能介绍
+* 界面与菜单
 * 使用范例
 ## 鸣谢
 ## 实用链接
