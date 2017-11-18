@@ -1,7 +1,12 @@
 # 恋恋のWIKI主页
-## NPK/IMG相关介绍
+## NPK/IMG文件结构介绍
 * NPK文件
 * IMG文件
+ * IMGV1
+ * IMGV2
+ * IMGV4
+ * IMGV5
+ * IMGV6
 ## EX代码库主页
 * 使用说明
 * KoishiEx实用类
