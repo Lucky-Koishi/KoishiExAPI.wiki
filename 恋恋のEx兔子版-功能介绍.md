@@ -5,7 +5,7 @@
 * IMG移动
 # IMG操作
 * 基本操作（新建、打开、保存）
-* IMG版本转换
+* [IMG版本转换](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/IMG%E7%89%88%E6%9C%AC%E8%BD%AC%E6%8D%A2)
 * 贴图操作(提取、插入、删除、替换)
 * 索引数据操作
 * 修改贴图坐标和帧域
