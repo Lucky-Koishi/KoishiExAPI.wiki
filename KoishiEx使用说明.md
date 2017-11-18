@@ -1,22 +1,86 @@
 # 序言
-    KoishiEx是用于解析和修改NPK、IMG文件的代码库，目前版本为1，完成于2017年11月15日。
-    KoishiEx允许任何人或组织以任何目的使用本代码库，包括用于商业目的，自由修改或重新开发等，同时须遵循以下协议：
+KoishiEx是用于解析和修改NPK、IMG文件的代码库，目前版本为1，完成于2017年11月15日。
+KoishiEx允许任何人或组织以任何目的使用本代码库，包括用于商业目的，自由修改或重新开发等，同时须遵循以下协议：
 1.	不允许您声明本代码库的原始版本为自己所创造。如果您在您的产品中使用了本代码库，您不需要在其相关文档中标明原作者（但您如果标注，会受到原作者感激）。
 2.	如果您针对本代码库进行了修改，您需要清楚地把修改位置标记出来，不可以让其他人将您修改后的版本误认为是代码库的原始版本。
 3.	以上两条同样适用于本代码库的所有后续更新版本。
     当前版本开发环境为Microsoft Windows 7，Microsoft Visual Studio 2010，使用语言为C++。当前版本基于zlib和libpng15进行开发。
 -- by 乘着歌声的翅膀（恋恋）2017.11.17
 # 前言
-    KoishiEx用于解析DNF下的ImagePack2文件夹下的NPK文件以及衍生出的IMG文件，并允许对其进行修改等操作。
-    NPK文件是DNF用于存储贴图的文件包，它由若干个IMG文件构成，而IMG文件又由若干个图片集构成。IMG文件根据包含图片的格式和读取方式，分为1-6的6个版本，KoishiEx支持对其中的2、4、5、6版本进行分析、操作和互相转换，并支持图片、IMG包的拆解、打包、替换等操作。
+KoishiEx用于解析DNF下的ImagePack2文件夹下的NPK文件以及衍生出的IMG文件，并允许对其进行修改等操作。
+NPK文件是DNF用于存储贴图的文件包，它由若干个IMG文件构成，而IMG文件又由若干个图片集构成。IMG文件根据包含图片的格式和读取方式，分为1-6的6个版本，KoishiEx支持对其中的2、4、5、6版本进行分析、操作和互相转换，并支持图片、IMG包的拆解、打包、替换等操作。
 KoishiEx不能用于解析音频NPK包，但是可以将NPK包内的音频文件名解析出来，但无法提取；KoishiEx同样不能用于解析其他不符合文件格式的其他文件，在使用KoishiEx制作EX或其他工具时，原则上应对解析是否成功进行判断，以增强工具的健壮性（虽然极特殊情况下，依然会解析成功但实际上是解析错误，从而仍然会导致程序崩溃）。
-    KoishiEx无法对敏感操作进行识别，例如将一个指向型索引项指向自己等，在制作EX等其他工具时，也需要务必注意到这一点，根据输出来确定您是否应该允许这么做。
+KoishiEx无法对敏感操作进行识别，例如将一个指向型索引项指向自己等，在制作EX等其他工具时，也需要务必注意到这一点，根据输出来确定您是否应该允许这么做。
 # 使用前设置
-    详见[使用前设置](about:blank)页面。
+    详见[使用前设置](www.baidu.com)页面。
 # KoishiEx代码库相关内容
-## 常数
-## 枚举
-## 基础类
-## 辅助类
-## 非API类
+## 其他类型重命名
+|Koishi变量名|基础变量名|描述|
+|-|:-:|:-:|
+|str|std::string|字符串|
+|b8|unsigned char|字节型|
+|i8|signed char|有符号字节型|
+|pb8|unsigned char *|字节型指针|
+|pi8|signed char *|有符号字节型指针|
+|lb8|std::vector<unsigned char>|字节数组，不建议使用该数据类型存储文件流，会极大影响运算速度|
+|li8|std::vector<signed char>|有符号字节数组|
+|b16|unsigned short|字型，RGB565、ARGB4444和ARGB1555的原始类型|
+|i16|short|短整型|
+|pb16|unsigned short *|字型指针|
+|pi16|short *|短整型指针|
+|lb16|std::vector<unsigned short>|字型数组|
+|li16|std::vector<short>|短整型数组|
+|b32|unsigned long|双字型，ARGB8888的原始类型，大部分结构（例如地址）也是以双字型存储|
+|i32|long|（长）整型，也等同于int|
+|pb32|unsigned long *|双字型指针|
+|pi32|long *|（长）整型指针|
+|lb32|std::vector<unsigned long>|双字型数组|
+|li32|std::vector<long>|（长）整型数组|
+|b64|unsigned long long|无符号长长整型，一般用于表示文件内的游标地址|
+|i64|long long|长长整型，一般用于表示文件内的地址偏移量|
+|pb64|unsigned long long *|无符号长长整型指针|
+|pi64|long long *|长长整型指针|
+|lb64|std::vector<unsigned long long>|无符号长长整型数组|
+|li64|std::vector<long long>|长长整型数组|
+|fl1|float|单精度型|
+|fl2|double|双精度型，一般用于颜色运算|
 
+## 常数
+|常数名|常数类型|描述|
+|--|:--:|:---------:|
+|NPKheaderStr|Koishi::str|NPK文件头16字节字符串"NeoplePack_Bill"|
+|IMGheaderStr|Koishi::str|IMG文件头16字节字符串"Neople Img File"，用于版本1之外|
+|IMGheaderStr2|Koishi::str|IMG文件头20字节字符串"Neople Image File"，用于版本1|
+|NPKext|Koishi::str|NPK文件扩展名".npk"|
+|IMGext|Koishi::str|IMG文件扩展名".img"|
+|IMGnameMask|Koishi::str|IMG文件名加密解密字符串，详见[NPK文件结构](www.baidu.com)|
+## 枚举
+|枚举名|描述|
+|-|:-:|
+|IMGversion|IMG文件的版本|
+|colorFormat|颜色格式|
+|colorMethod|颜色(像素矩阵)混合方式|
+|compressType|压缩方式|
+|DDSPixelFormatID|DDS像素压缩类型|
+|picChangablePara|图片帧可修改参数|
+|command|命令代码(不建议使用)|
+|channelFlag|通道号|
+|layerMethod|颜色(像素矩阵)混合顺序|
+
+## 基础类
+|类名|描述|
+|-|:-:|
+|NPKobject|NPK对象类，封装了对NPK文件相关操作|
+|IMGobject|IMG对象类，封装了对IMG文件相关操作|
+## 辅助类
+|类名|描述|
+|-|:-:|
+|stream|数据流类或字节流类|
+|color|颜色类|
+|point|坐标点类|
+|size|尺寸类|
+|matrix|像素矩阵类|
+|palette|调色板类|
+|IMGindex|IMG索引项类|
+|PICinfo|图片帧索引项类|
+|DDSinfo|DDS图片索引项类|
