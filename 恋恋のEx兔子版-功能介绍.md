@@ -1,6 +1,7 @@
 # NPK操作
-* [基本操作](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/NPK%E6%93%8D%E4%BD%9C)（新建、打开、保存）
-* IMG文件操作（提取、插入外部、替换、删除）
+* [基本操作](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C(NPK%E6%93%8D%E4%BD%9C))（新建、打开、保存）
+* [提取IMG文件操作](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/%E6%8F%90%E5%8F%96IMG%E6%96%87%E4%BB%B6(NPK%E6%93%8D%E4%BD%9C))
+* 插入、替换、删除IMG文件
 * 重命名IMG
 * IMG移动
 # IMG操作
