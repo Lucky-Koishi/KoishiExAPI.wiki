@@ -16,7 +16,7 @@
 * [功能介绍](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/%E6%81%8B%E6%81%8B%E3%81%AEEx%E5%85%94%E5%AD%90%E7%89%88-%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
 * [界面与菜单](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/%E6%81%8B%E6%81%8B%E3%81%AEEx%E5%85%94%E5%AD%90%E7%89%88-%E7%95%8C%E9%9D%A2%E4%B8%8E%E6%93%8D%E4%BD%9C%E8%8F%9C%E5%8D%95)
 * 使用范例
-## 鸣谢
+## [鸣谢](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/%E6%81%8B%E6%81%8B%E3%81%AEEx%E5%85%94%E5%AD%90%E7%89%88#%E9%B8%A3%E8%B0%A2)
 ## 实用链接
 * [COLG网站](http://bbs.colg.cn/forum.php)
 * [恋恋制造作坊](http://bbs.colg.cn/thread-4195398-1-1.html)
