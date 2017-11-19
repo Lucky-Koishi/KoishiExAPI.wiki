@@ -19,7 +19,7 @@
 * 颜色方案操作
 * DDS贴图操作
 # 贴图浏览
-* 相对坐标显示模式
+* [相对坐标显示模式](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/%E7%9B%B8%E5%AF%B9%E5%9D%90%E6%A0%87%E6%98%BE%E7%A4%BA%E6%A8%A1%E5%BC%8F(%E8%B4%B4%E5%9B%BE%E6%B5%8F%E8%A7%88))
 * 索引显示模式
 * DDS引用显示模式
 * 混合模式显示模式
