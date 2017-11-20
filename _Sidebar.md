@@ -7,8 +7,8 @@
  * IMGV4
  * IMGV5
  * IMGV6
-## [EX代码库主页](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/KoishiEx)
-* KoishiEx实用类
+## [EX代码库主页](KoishiEx)
+* [KoishiEx基础类](KoishiEx基础类)
 * KoishiEx辅助类
 * KoishiEx使用范例
 ## [EX兔子版主页](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/%E6%81%8B%E6%81%8B%E3%81%AEEx%E5%85%94%E5%AD%90%E7%89%88)
