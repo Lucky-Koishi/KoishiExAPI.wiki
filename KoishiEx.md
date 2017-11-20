@@ -1,17 +1,14 @@
-# 序言
-KoishiEx是用于解析和修改NPK、IMG文件的代码库，目前版本为1，完成于2017年11月15日。
-KoishiEx允许任何人或组织以任何目的使用本代码库，包括用于商业目的，自由修改或重新开发等，同时须遵循以下协议：
-1.	不允许您声明本代码库的原始版本为自己所创造。如果您在您的产品中使用了本代码库，您不需要在其相关文档中标明原作者（但您如果标注，会受到原作者感激）。
-2.	如果您针对本代码库进行了修改，您需要清楚地把修改位置标记出来，不可以让其他人将您修改后的版本误认为是代码库的原始版本。
-3.	以上两条同样适用于本代码库的所有后续更新版本。
-    当前版本开发环境为Microsoft Windows 7，Microsoft Visual Studio 2010，使用语言为C++。当前版本基于zlib和libpng15进行开发。
--- by 乘着歌声的翅膀（恋恋）2017.11.17
-# 前言
-KoishiEx用于解析DNF下的ImagePack2文件夹下的NPK文件以及衍生出的IMG文件，并允许对其进行修改等操作。
-NPK文件是DNF用于存储贴图的文件包，它由若干个IMG文件构成，而IMG文件又由若干个图片集构成。IMG文件根据包含图片的格式和读取方式，分为1-6的6个版本，KoishiEx支持对其中的2、4、5、6版本进行分析、操作和互相转换，并支持图片、IMG包的拆解、打包、替换等操作。
-KoishiEx不能用于解析音频NPK包，但是可以将NPK包内的音频文件名解析出来，但无法提取；KoishiEx同样不能用于解析其他不符合文件格式的其他文件，在使用KoishiEx制作EX或其他工具时，原则上应对解析是否成功进行判断，以增强工具的健壮性（虽然极特殊情况下，依然会解析成功但实际上是解析错误，从而仍然会导致程序崩溃）。
-KoishiEx无法对敏感操作进行识别，例如将一个指向型索引项指向自己等，在制作EX等其他工具时，也需要务必注意到这一点，根据输出来确定您是否应该允许这么做。
-# 主要功能
+|<p align="left">目录<br/>一 KoishiEx 介绍<br/>二 KoishiEx WIKI介绍<br/>三 KoishiEx 数据类型重命名<br/>四 KoishiEx 宏定义、常数<br/>五 KoishiEx 基础类<br/>六 KoishiEx 枚举<br/>七 KoishiEx 辅助类<br/>八 范例列表</p>|
+|-|
+# 介绍
+　　KoishiEx是用于解析和修改NPK、IMG文件的代码库，目前版本为1。
+<br/>　　完成于2017年11月15日，作者：乘着歌声的翅膀（恋恋）
+### 简介
+　　KoishiEx用于解析DNF下的ImagePack2文件夹下的NPK文件以及衍生出的IMG文件，并允许对其进行修改等操作。
+<br/>　　NPK文件是DNF用于存储贴图的文件包，它由若干个IMG文件构成，而IMG文件又由若干个图片集构成。IMG文件根据包含图片的格式和读取方式，分为1-6的6个版本，KoishiEx支持对其中的2、4、5、6版本进行分析、操作和互相转换，并支持图片、IMG包的拆解、打包、替换等操作。
+<br/>　　KoishiEx不能用于解析音频NPK包，但是可以将NPK包内的音频文件名解析出来，但无法提取；KoishiEx同样不能用于解析其他不符合文件格式的其他文件，在使用KoishiEx制作EX或其他工具时，原则上应对解析是否成功进行判断，以增强工具的健壮性（虽然极特殊情况下，依然会解析成功但实际上是解析错误，从而仍然会导致程序崩溃）。
+<br/>　　KoishiEx无法对敏感操作进行识别，例如将一个指向型索引项指向自己等，在制作EX等其他工具时，也需要务必注意到这一点，根据输出来确定您是否应该允许这么做。
+### 主要功能
 * 读取并解析NPK文件、IMG文件(限2、4、5、6版本)到指定的NPK对象、IMG对象中。
 * 将NPK对象、IMG对象的内容存储为NPK文件、IMG文件。
 * IMG文件内部图片提取为像素矩阵。
@@ -21,10 +18,12 @@ KoishiEx无法对敏感操作进行识别，例如将一个指向型索引项指
 * 数据流编辑和控制，导入导出为二进制文件。
 * 颜色编辑和控制，导入导出为act文件。
 * 像素矩阵的编辑、控制、剪切、扩充、拼合、导入导出为png文件。
-# 使用前设置
-    详见[使用前设置](www.baidu.com)页面。
-# KoishiEx代码库相关内容
-## 其他类型重命名
+### 其他其他需要知悉的内容
+* 代码库版权声明。
+* 代码库的使用前设置。
+# KoishiEx WIKI 介绍
+　　这个WIKI暂时由原作者编写和维护，待全部写好后会开放全体用户来维护，姑且把它当成使用手册来看待吧。
+# KoishiEx 数据类型重命名
 |Koishi变量名|基础变量名|描述|
 |-|:-:|:-:|
 |str|std::string|字符串|
@@ -55,7 +54,25 @@ KoishiEx无法对敏感操作进行识别，例如将一个指向型索引项指
 |fl1|float|单精度型|
 |fl2|double|双精度型，一般用于颜色运算|
 
-## 常数
+# KoishiEx 宏定义、常数
+|宏定义|描述|
+|--|:-----------:|
+|KOISHI_EX_VER|KOISHIEX版本号，1.1|
+|MAX_UNCOMPRESSED_DATA_LENGTH|进行数据解压的最大尝试长度，0x1000000|
+|declare_base(y,x)|一种简易声明类成员属性的宏，包括声明类成员，一个set函数，一个get和gePtr函数见下文。|
+|unclare|表示尚未定义的函数。|
+
+declare(x,y)等价于：
+<br/><code>protected:</code>
+<br/><code>  y x;</code>
+<br/><code>public:</code>
+<br/><code>inline void set_x(const y &val)</code>
+<br/><code>  x = val;</code>
+<br/><code>inline y get_x() const</code>
+<br/><code>  return x;</code>
+<br/><code>inline y *getPtr_x() const</code>
+<br/><code>  return &x;</code>
+
 |常数名|常数类型|描述|
 |--|:--:|:---------:|
 |NPKheaderStr|Koishi::str|NPK文件头16字节字符串"NeoplePack_Bill"|
@@ -64,7 +81,14 @@ KoishiEx无法对敏感操作进行识别，例如将一个指向型索引项指
 |NPKext|Koishi::str|NPK文件扩展名".npk"|
 |IMGext|Koishi::str|IMG文件扩展名".img"|
 |IMGnameMask|Koishi::str|IMG文件名加密解密字符串，详见[NPK文件结构](www.baidu.com)|
-## 枚举
+
+# KoishiEx 基础类
+|类名|描述|
+|-|:-:|
+|NPKobject|NPK对象类，封装了对NPK文件相关操作|
+|IMGobject|IMG对象类，封装了对IMG文件相关操作|
+
+# KoishiEx 枚举
 |枚举名|描述|
 |-|:-:|
 |IMGversion|IMG文件的版本|
@@ -77,12 +101,7 @@ KoishiEx无法对敏感操作进行识别，例如将一个指向型索引项指
 |channelFlag|通道号|
 |layerMethod|颜色(像素矩阵)混合顺序|
 
-## 基础类
-|类名|描述|
-|-|:-:|
-|NPKobject|NPK对象类，封装了对NPK文件相关操作|
-|IMGobject|IMG对象类，封装了对IMG文件相关操作|
-## 辅助类
+# KoishiEx 辅助类
 |类名|描述|
 |-|:-:|
 |stream|数据流类或字节流类|
@@ -94,3 +113,5 @@ KoishiEx无法对敏感操作进行识别，例如将一个指向型索引项指
 |IMGindex|IMG索引项类|
 |PICinfo|图片帧索引项类|
 |DDSinfo|DDS图片索引项类|
+
+# 范例列表
