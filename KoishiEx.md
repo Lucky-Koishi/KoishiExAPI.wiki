@@ -1,4 +1,4 @@
-|<p align="left">目录<br/>一 KoishiEx 介绍<br/>二 KoishiEx WIKI介绍<br/>三 KoishiEx 数据元素<br/>四 KoishiEx 宏定义、常数<br/>五 KoishiEx 基础类<br/>六 KoishiEx 枚举<br/>七 KoishiEx 辅助类<br/>八 范例列表</p>|
+|<p align="left">目录<br/>一 KoishiEx 介绍<br/>二 KoishiEx WIKI介绍<br/>三 KoishiEx 数据元素<br/>四 范例列表</p>|
 |-|
 # 介绍
 　　KoishiEx是用于解析和修改NPK、IMG文件的代码库，目前版本为1。
@@ -23,17 +23,14 @@
 * 代码库的使用前设置。
 # KoishiEx WIKI 介绍
 　　这个WIKI暂时由原作者编写和维护，待全部写好后会开放全体用户来维护，姑且把它当成使用手册来看待吧。
-# KoishiEx 数据类型重命名
-　　参见[KoishiEx 数据类型重命名](KoishiEx数据类型重命名)页面。
-# KoishiEx 宏定义、常数
-　　参见[KoishiEx 宏定义、常数](KoishiEx宏定义、常数)页面。
-# KoishiEx 基础类
-|类名|描述|
-|-|:-:|
-|Koishi::NPKobject|NPK对象类，封装了对NPK文件相关操作|
-|Koishi::IMGobject|IMG对象类，封装了对IMG文件相关操作|
-
-# KoishiEx 枚举
+# KoishiEx 数据元素
+### KoishiEx数据类型重命名
+　　KoishiEx代码库中对基础数据类型（包括char、short、long、int、long long、double、float）以及某些C++API类型(包括std::string以及各种类型的std::vector)进行了重命名，请参见[KoishiEx 数据类型重命名](KoishiEx数据类型重命名)页面。
+### KoishiEx 宏定义、常数
+　　KoishiEx代码库所使用的宏定义和常数，参见[KoishiEx 宏定义、常数](KoishiEx宏定义、常数)页面。
+### KoishiEx 基础类
+　　[KoishiEx基础类](KoishiEx基础类)是本代码库最主要的类，用于对NPK和IMG文件进行解析和编辑，包括NPKobject类和IMGobject类。
+### KoishiEx 枚举
 |枚举名|描述|
 |-|:-:|
 |Koishi::IMGversion|IMG文件的版本，例如V2等|
@@ -46,7 +43,7 @@
 |Koishi::channelFlag|通道号，A、R、G、B|
 |Koishi::layerMethod|颜色(像素矩阵)混合顺序，即上和下|
 
-# KoishiEx 辅助类和衍生类
+### KoishiEx 辅助类和衍生类
 |类名|描述|
 |-|:-:|
 |Koishi::stream|数据流类或字节流类，KoishiEx处理数据流的基本类|
