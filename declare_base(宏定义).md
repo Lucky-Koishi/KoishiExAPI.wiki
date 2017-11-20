@@ -10,7 +10,7 @@
 <br/><code>　　inline int get_a() const{</code>
 <br/><code>　　　　return a;</code>
 <br/><code>　　}</code>
-<br/><code>　　inline int *getPtr_a(){</code>
+<br/><code>　　inline int * getPtr_a(){</code>
 <br/><code>　　　　return &a;</code>
 <br/><code>　　}</code>
 <br/><code>　　inline void set_a(const int &val){</code>
