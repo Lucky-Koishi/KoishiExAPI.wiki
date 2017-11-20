@@ -11,7 +11,7 @@
 * [KoishiEx宏定义、常数](KoishiEx宏定义、常数)
 * [KoishiEx枚举](KoishiEx枚举)
 * [KoishiEx基础类](KoishiEx基础类)
-* [KoishiEx辅助类](KoishiEx辅助类)
+* [KoishiEx辅助类](KoishiEx辅助类和衍生类)
 * KoishiEx使用范例
 ## [EX兔子版主页](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/%E6%81%8B%E6%81%8B%E3%81%AEEx%E5%85%94%E5%AD%90%E7%89%88)
 * [功能介绍](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/%E6%81%8B%E6%81%8B%E3%81%AEEx%E5%85%94%E5%AD%90%E7%89%88-%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
