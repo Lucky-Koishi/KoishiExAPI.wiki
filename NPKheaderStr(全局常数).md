@@ -10,6 +10,6 @@
 <br/><code>if(NPKheaderStr == (s = st.readString(16)))</code>
 <br/><code>　　printf("This is an NPK file.");</code>
 <br/><code>else</code>
-<br/><code>　　printf("This is NOT an NPK file.")</code>
+<br/><code>　　printf("This is NOT an NPK file.");</code>
 <br/>
 <br/>参见[IMGheaderStr](IMGheaderStr(全局常数)), [IMGheaderStr2](IMGheaderStr2(全局常数))
