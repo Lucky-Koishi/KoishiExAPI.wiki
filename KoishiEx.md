@@ -85,33 +85,44 @@ declare(x,y)等价于：
 # KoishiEx 基础类
 |类名|描述|
 |-|:-:|
-|NPKobject|NPK对象类，封装了对NPK文件相关操作|
-|IMGobject|IMG对象类，封装了对IMG文件相关操作|
+|Koishi::NPKobject|NPK对象类，封装了对NPK文件相关操作|
+|Koishi::IMGobject|IMG对象类，封装了对IMG文件相关操作|
 
 # KoishiEx 枚举
 |枚举名|描述|
 |-|:-:|
-|IMGversion|IMG文件的版本|
-|colorFormat|颜色格式|
-|colorMethod|颜色(像素矩阵)混合方式|
-|compressType|压缩方式|
-|DDSPixelFormatID|DDS像素压缩类型|
-|picChangablePara|图片帧可修改参数|
-|command|命令代码(不建议使用)|
-|channelFlag|通道号|
-|layerMethod|颜色(像素矩阵)混合顺序|
+|Koishi::IMGversion|IMG文件的版本，例如V2等|
+|Koishi::colorFormat|颜色格式，例如ARGB1555等|
+|Koishi::colorMethod|颜色(像素矩阵)混合方式，例如覆盖、变亮、正片叠底等|
+|Koishi::compressType|压缩方式、例如ZLIB等|
+|Koishi::DDSPixelFormatID|DDS像素压缩类型、DXT1\3\5|
+|Koishi::picChangablePara|图片帧可修改参数、例如帧域、基准点|
+|Koishi::command|命令代码(不建议使用)|
+|Koishi::channelFlag|通道号，A、R、G、B|
+|Koishi::layerMethod|颜色(像素矩阵)混合顺序，即上和下|
 
-# KoishiEx 辅助类
+# KoishiEx 辅助类和衍生类
 |类名|描述|
 |-|:-:|
-|stream|数据流类或字节流类|
-|color|颜色类|
-|point|坐标点类|
-|size|尺寸类|
-|matrix|像素矩阵类|
-|palette|调色板类|
-|IMGindex|IMG索引项类|
-|PICinfo|图片帧索引项类|
-|DDSinfo|DDS图片索引项类|
+|Koishi::stream|数据流类或字节流类，KoishiEx处理数据流的基本类|
+|Koishi::color|颜色类，KoishiEx处理颜色的基本类，包含A\R\G\B四个分量|
+|Koishi::colorHSV|颜色HSV分量结构，用于实现明度、对比度和色调的调整|
+|Koishi::point|坐标点类，包含x,y两个分量|
+|Koishi::size|尺寸类，包含宽和高两个分量|
+|Koishi::pstream|数据流指针，等价于*Koishi::stream|
+|Koishi::pcolor|颜色指针，等价于*Koishi::color|
+|Koishi::lcolor|颜色列表，等价于std::vector<Koishi::color>|
+|Koishi::llcolor|颜色表，等价于std::vector<Koishi::lcolor>|
+|Koishi::ppoint|坐标点指针，等价于*Koishi::point|
+|Koishi::psize|尺寸指针，等价于*Koishi::size|
+|Koishi::matrix|像素矩阵类，KoishiEx处理图片和画布的基本类，包含一个颜色数组的首地址和颜色数，以及画布长和宽|
+|Koishi::palette|调色板类，KoishiEx处理含有调色板数据的IMG时使用的类，包含一个颜色表|
+|Koishi::IMGindex|IMG索引项类，IMG文件位于NPK头部、与IMG本身无关信息（包括IMG在NPK的位置，大小以及路径名）|
+|Koishi::PICinfo|图片帧索引项类，IMG文件内部图片帧信息|
+|Koishi::DDSinfo|DDS图片索引项类，版本V5的IMG文件内部的DDS图片信息|
+|Koishi::IMGcontent|IMG索引项列表，等价于vector<Koishi::IMGindex>，每个NPK均含有一个IMG索引项列表|
+|Koishi::IMGlist|IMG对象列表，等价于vector<Koishi::IMGobject>，不建议使用|
+|Koishi::PIClist|图片帧索引列表，等价于vector<Koishi::PICinfo>，每个IMG均包含一个图片帧索引列表|
+|Koishi::DDSlist|DDS图片索引列表，等价于vector<Koishi::DDSinfo>，每个V5的IMG均包含一个图片帧索引列表|
 
 # 范例列表
