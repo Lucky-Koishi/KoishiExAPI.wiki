@@ -1,6 +1,6 @@
 ### 声明
-<code>#define declare_basefun(_member,_type) protected:_type _member;public:inline _type get_##_member() const{return _member;}inline _type*getPtr_##_member(){return &_member;}inline void set_##_member(_type val){_member=val;}</code>
-###描述
+<code>#define declare_basefun(_member,_type) protected:_type _member;public:inline _type get_##_member() const{return _member;}inline _type * getPtr_##_member(){return &_member;}inline void set_##_member(_type val){_member=val;}</code>
+### 描述
 　　此宏用于为一个类声明一个较为简单的成员属性，以及三个内联函数set_XXX, get_XXX, getPtr_XXX分别用于修改变量，获得变量值以及变量指针。例如：
 <br/><code>declare_basefun(a,int);</code>
 <br/>等价于：
