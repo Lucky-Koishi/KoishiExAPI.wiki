@@ -21,8 +21,8 @@
 |-|:-:|
 |Koishi::pstream|<p align="left">数据流指针，等价于*Koishi::stream</p>|
 |Koishi::pcolor|<p align="left">颜色指针，等价于*Koishi::color</p>|
-|Koishi::lcolor|<p align="left">颜色列表，等价于std::vector<Koishi::color></p>|
-|Koishi::llcolor|<p align="left">颜色表，等价于std::vector<Koishi::lcolor></p>|
+|Koishi::lcolor|<p align="left">颜色列表，等价于std::vector&lt;Koishi::color&gt;</p>|
+|Koishi::llcolor|<p align="left">颜色表，等价于std::vector&lt;Koishi::lcolor&gt;</p>|
 |Koishi::ppoint|<p align="left">坐标点指针，等价于*Koishi::point</p>|
 |Koishi::psize|<p align="left">尺寸指针，等价于*Koishi::size</p>|
 |Koishi::IMGcontent|<p align="left">IMG索引项列表，等价于vector&lt;Koishi::IMGinde&gt;，每个NPK均含有一个IMG索引项列表</p>|
