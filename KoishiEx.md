@@ -26,7 +26,7 @@
 # KoishiEx 数据类型重命名
 |Koishi变量名|基础变量名|描述|
 |-|:-:|:-:|
-|str|std::string|字符串|
+|str|[std::string](http://www.cplusplus.com/reference/string/string/)|字符串|
 |b8|unsigned char|字节型|
 |i8|signed char|有符号字节型|
 |pb8|unsigned char *|字节型指针|
