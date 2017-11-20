@@ -24,9 +24,9 @@
 # KoishiEx WIKI 介绍
 　　这个WIKI暂时由原作者编写和维护，待全部写好后会开放全体用户来维护，姑且把它当成使用手册来看待吧。
 # KoishiEx 数据类型重命名
-　　参见[KoishiEx 数据类型重命名](KoishiEx 数据类型重命名)页面。
+　　参见[KoishiEx 数据类型重命名](KoishiEx数据类型重命名)页面。
 # KoishiEx 宏定义、常数
-　　参见[KoishiEx 宏定义、常数](KoishiEx 宏定义、常数)页面。
+　　参见[KoishiEx 宏定义、常数](KoishiEx宏定义、常数)页面。
 # KoishiEx 基础类
 |类名|描述|
 |-|:-:|
