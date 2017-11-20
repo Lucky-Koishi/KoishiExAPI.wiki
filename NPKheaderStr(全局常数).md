@@ -12,4 +12,4 @@
 <br/><code>else</code>
 <br/><code>　　printf("This is NOT an NPK file.")</code>
 <br/>
-<br/>参见[IMGheaderStr](KoishiEx::IMGheaderStr(全局常数)), [IMGheaderStr2](Koishi::Ex::IMGheaderStr2(全局常数))
+<br/>参见[IMGheaderStr](IMGheaderStr(全局常数)), [IMGheaderStr2](IMGheaderStr2(全局常数))
