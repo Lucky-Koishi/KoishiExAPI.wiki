@@ -1,6 +1,6 @@
 ### 声明
 <code>str KoishiEx::NPKheaderStr = "NeoplePack_Bill";</code>
-### 介绍
+### 描述
 　　NPK文件的文件标识符，位于每个NPK文件的前16字节。
 <br/>　　可以通过读取某个文件的前16字节后与该常数字符串做对比，来**初步**判定该文件是否为NPK文件，例如：
 <br/>
