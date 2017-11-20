@@ -1,4 +1,4 @@
-|<p align="left">目录<br/>一 KoishiEx 介绍<br/>二 KoishiEx WIKI介绍<br/>三 KoishiEx 数据类型重命名<br/>四 KoishiEx 宏定义、常数<br/>五 KoishiEx 基础类<br/>六 KoishiEx 枚举<br/>七 KoishiEx 辅助类<br/>八 范例列表</p>|
+|<p align="left">目录<br/>一 KoishiEx 介绍<br/>二 KoishiEx WIKI介绍<br/>三 KoishiEx 数据元素<br/>四 KoishiEx 宏定义、常数<br/>五 KoishiEx 基础类<br/>六 KoishiEx 枚举<br/>七 KoishiEx 辅助类<br/>八 范例列表</p>|
 |-|
 # 介绍
 　　KoishiEx是用于解析和修改NPK、IMG文件的代码库，目前版本为1。
@@ -24,64 +24,9 @@
 # KoishiEx WIKI 介绍
 　　这个WIKI暂时由原作者编写和维护，待全部写好后会开放全体用户来维护，姑且把它当成使用手册来看待吧。
 # KoishiEx 数据类型重命名
-|Koishi变量名|基础变量名|描述|
-|-|:-:|:-:|
-|str|[std::string](http://www.cplusplus.com/reference/string/string/)|字符串|
-|b8|unsigned char|字节型|
-|i8|signed char|有符号字节型|
-|pb8|unsigned char *|字节型指针|
-|pi8|signed char *|有符号字节型指针|
-|lb8|std::vector<unsigned char>|字节数组，不建议使用该数据类型存储文件流，会极大影响运算速度|
-|li8|std::vector<signed char>|有符号字节数组|
-|b16|unsigned short|字型，RGB565、ARGB4444和ARGB1555的原始类型|
-|i16|short|短整型|
-|pb16|unsigned short *|字型指针|
-|pi16|short *|短整型指针|
-|lb16|std::vector<unsigned short>|字型数组|
-|li16|std::vector<short>|短整型数组|
-|b32|unsigned long|双字型，ARGB8888的原始类型，大部分结构（例如地址）也是以双字型存储|
-|i32|long|（长）整型，也等同于int|
-|pb32|unsigned long *|双字型指针|
-|pi32|long *|（长）整型指针|
-|lb32|std::vector<unsigned long>|双字型数组|
-|li32|std::vector<long>|（长）整型数组|
-|b64|unsigned long long|无符号长长整型，一般用于表示文件内的游标地址|
-|i64|long long|长长整型，一般用于表示文件内的地址偏移量|
-|pb64|unsigned long long *|无符号长长整型指针|
-|pi64|long long *|长长整型指针|
-|lb64|std::vector<unsigned long long>|无符号长长整型数组|
-|li64|std::vector<long long>|长长整型数组|
-|fl1|float|单精度型|
-|fl2|double|双精度型，一般用于颜色运算|
-
+　　参见[KoishiEx 数据类型重命名](KoishiEx 数据类型重命名)页面。
 # KoishiEx 宏定义、常数
-|宏定义|描述|
-|--|:-----------:|
-|KOISHI_EX_VER|KOISHIEX版本号，1.1|
-|MAX_UNCOMPRESSED_DATA_LENGTH|进行数据解压的最大尝试长度，0x1000000|
-|declare_base(y,x)|一种简易声明类成员属性的宏，包括声明类成员，一个set函数，一个get和gePtr函数见下文。|
-|unclare|表示尚未定义的函数。|
-
-declare(x,y)等价于：
-<br/><code>protected:</code>
-<br/><code>  y x;</code>
-<br/><code>public:</code>
-<br/><code>inline void set_x(const y &val)</code>
-<br/><code>  x = val;</code>
-<br/><code>inline y get_x() const</code>
-<br/><code>  return x;</code>
-<br/><code>inline y *getPtr_x() const</code>
-<br/><code>  return &x;</code>
-
-|常数名|常数类型|描述|
-|--|:--:|:---------:|
-|NPKheaderStr|Koishi::str|NPK文件头16字节字符串"NeoplePack_Bill"|
-|IMGheaderStr|Koishi::str|IMG文件头16字节字符串"Neople Img File"，用于版本1之外|
-|IMGheaderStr2|Koishi::str|IMG文件头20字节字符串"Neople Image File"，用于版本1|
-|NPKext|Koishi::str|NPK文件扩展名".npk"|
-|IMGext|Koishi::str|IMG文件扩展名".img"|
-|IMGnameMask|Koishi::str|IMG文件名加密解密字符串，详见[NPK文件结构](www.baidu.com)|
-
+　　参见[KoishiEx 宏定义、常数](KoishiEx 宏定义、常数)页面。
 # KoishiEx 基础类
 |类名|描述|
 |-|:-:|
