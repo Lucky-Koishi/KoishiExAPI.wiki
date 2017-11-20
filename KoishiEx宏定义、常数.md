@@ -11,8 +11,8 @@
 |常数名|常数类型|描述|
 |--|:--:|:---------:|
 |[NPKheaderStr](NPKheaderStr(全局常数))|Koishi::str|NPK文件头16字节字符串"NeoplePack_Bill"|
-|[IMGheaderStr](Koishi::IMGheaderStr(全局常数))|Koishi::str|IMG文件头16字节字符串"Neople Img File"，用于版本1之外|
-|[IMGheaderStr2](Koishi::IMGheaderStr2(全局常数))|Koishi::str|IMG文件头20字节字符串"Neople Image File"，用于版本1|
-|[NPKext](Koishi::NPKext(全局常数))|Koishi::str|NPK文件扩展名".npk"|
-|[IMGext](Koishi::IMGext(全局常数))|Koishi::str|IMG文件扩展名".img"|
-|[IMGnameMask](Koishi::IMGnameMask(全局常数))|Koishi::str|IMG文件名加密解密字符串，详见[NPK文件结构](NPK文件结构)|
+|[IMGheaderStr](IMGheaderStr(全局常数))|Koishi::str|IMG文件头16字节字符串"Neople Img File"，用于版本1之外|
+|[IMGheaderStr2](IMGheaderStr2(全局常数))|Koishi::str|IMG文件头20字节字符串"Neople Image File"，用于版本1|
+|[NPKext](NPKext(全局常数))|Koishi::str|NPK文件扩展名".npk"|
+|[IMGext](IMGext(全局常数))|Koishi::str|IMG文件扩展名".img"|
+|[IMGnameMask](IMGnameMask(全局常数))|Koishi::str|IMG文件名加密解密字符串，详见[NPK文件结构](NPK文件结构)|
