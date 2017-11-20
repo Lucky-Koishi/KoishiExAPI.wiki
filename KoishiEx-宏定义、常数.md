@@ -15,4 +15,4 @@
 |[IMGheaderStr2](Koishi::IMGheaderStr2(全局常数))|Koishi::str|IMG文件头20字节字符串"Neople Image File"，用于版本1|
 |[NPKext](Koishi::NPKext(全局常数))|Koishi::str|NPK文件扩展名".npk"|
 |[IMGext](Koishi::IMGext(全局常数))|Koishi::str|IMG文件扩展名".img"|
-|[IMGnameMask](Koishi::IMGnameMask(全局常数))|Koishi::str|IMG文件名加密解密字符串，详见[NPK文件结构](NPK文件结构|
+|[IMGnameMask](Koishi::IMGnameMask(全局常数))|Koishi::str|IMG文件名加密解密字符串，详见[NPK文件结构](NPK文件结构)|
