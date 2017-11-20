@@ -13,4 +13,4 @@
 <br/><code>　　printf("This is NOT an IMG file.");</code>
 <br/>
 <br/>　　该标识符不适用于V1，若尝试解析V1的IMG文件，应使用IMGheaderStr2（但本代码库不支持解析V1）。
-<br/>　　参见[IMGheaderStr](IMGheaderStr(全局常数)), [IMGheaderStr2](IMGheaderStr2(全局常数)) 
+<br/>　　参见[NPKheaderStr](NPKheaderStr(全局常数)), [IMGheaderStr2](IMGheaderStr2(全局常数)) 
