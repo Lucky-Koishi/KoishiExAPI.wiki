@@ -10,7 +10,7 @@
 
 |常数名|常数类型|描述|
 |--|:--:|:---------:|
-|[NPKheaderStr](Koishi::NPKheaderStr(全局常数))|Koishi::str|NPK文件头16字节字符串"NeoplePack_Bill"|
+|[NPKheaderStr](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/KoishiEx::NPKheaderStr(%E5%85%A8%E5%B1%80%E5%B8%B8%E6%95%B0))|Koishi::str|NPK文件头16字节字符串"NeoplePack_Bill"|
 |[IMGheaderStr](Koishi::IMGheaderStr(全局常数))|Koishi::str|IMG文件头16字节字符串"Neople Img File"，用于版本1之外|
 |[IMGheaderStr2](Koishi::IMGheaderStr2(全局常数))|Koishi::str|IMG文件头20字节字符串"Neople Image File"，用于版本1|
 |[NPKext](Koishi::NPKext(全局常数))|Koishi::str|NPK文件扩展名".npk"|
