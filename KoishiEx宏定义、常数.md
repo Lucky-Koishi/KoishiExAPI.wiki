@@ -3,7 +3,7 @@
 |--|:-----------:|
 |[KOISHI_EX_VER](KOISHI_EX_VER(宏定义))|KOISHIEX版本号，1.1|
 |[MAX_UNCOMPRESSED_DATA_LENGTH](MAX_UNCOMPRESSED_DATA_LENGTH(宏定义))|进行数据解压的最大尝试长度，0x1000000|
-|[declare_base(y,x)](declare_base(宏定义))|一种简易声明类成员属性的宏，包括声明类成员，一个set函数，一个get和gePtr函数见下文。|
+|[declare_base(y,x)](declare_base(宏定义))|一种简易声明类成员属性的宏，包括声明类成员，一个set函数，一个get和gePtr函数。|
 |[unclare](unclare(宏定义))|表示尚未定义的函数。|
 
 # KoishiEx 常数
