@@ -4,12 +4,12 @@
 ### 描述
 　　该枚举表示颜色(或像素矩阵)进行混合的算法。混合模式即Photoshop里所列出的混合模式，详情可以参照维基百科[Blend Mode](https://en.wikipedia.org/wiki/Blend_modes)。
 <br/>　　colorMethod对象通常用于执行两个像素矩阵进行叠加(或拼合)的方式。例如：以下代码用于将图层1铺在图层2上，使用线性减淡混合模式：
-<br/><code>matrix layer1, layer2;</code>
+<br/><br/><code>matrix layer1, layer2;</code>
 <br/><code>layer1.loadPNG("OBJ.PNG");</code>
 <br/><code>layer2.loadPNG("BKG.PNG");</code>
 <br/><code>layer2.putFore(layer1, LINEARDODGE);</code>
 <br/><code>layer2.savePNG("OBJ on BGK.PNG");</code>
-<br/>　　colorFormat枚举中包含的值如下表所示：
+<br/><br/>　　colorFormat枚举中包含的值如下表所示：
 
 |元素|整型值|描述|
 |-|-|-|
