@@ -31,40 +31,11 @@
 ### KoishiEx 基础类
 　　[KoishiEx基础类](KoishiEx基础类)是本代码库最主要的类，用于对NPK和IMG文件进行解析和编辑，包括NPKobject类和IMGobject类。
 ### KoishiEx 枚举
-|枚举名|描述|
-|-|:-:|
-|Koishi::IMGversion|IMG文件的版本，例如V2等|
-|Koishi::colorFormat|颜色格式，例如ARGB1555等|
-|Koishi::colorMethod|颜色(像素矩阵)混合方式，例如覆盖、变亮、正片叠底等|
-|Koishi::compressType|压缩方式、例如ZLIB等|
-|Koishi::DDSPixelFormatID|DDS像素压缩类型、DXT1\3\5|
-|Koishi::picChangablePara|图片帧可修改参数、例如帧域、基准点|
-|Koishi::command|命令代码(不建议使用)|
-|Koishi::channelFlag|通道号，A、R、G、B|
-|Koishi::layerMethod|颜色(像素矩阵)混合顺序，即上和下|
-
+　　KoishiEx代码库所使用的枚举，请参见[KoishiEx枚举](KoishiEx枚举)页面。
 ### KoishiEx 辅助类和衍生类
-|类名|描述|
-|-|:-:|
-|Koishi::stream|数据流类或字节流类，KoishiEx处理数据流的基本类|
-|Koishi::color|颜色类，KoishiEx处理颜色的基本类，包含A\R\G\B四个分量|
-|Koishi::colorHSV|颜色HSV分量结构，用于实现明度、对比度和色调的调整|
-|Koishi::point|坐标点类，包含x,y两个分量|
-|Koishi::size|尺寸类，包含宽和高两个分量|
-|Koishi::pstream|数据流指针，等价于*Koishi::stream|
-|Koishi::pcolor|颜色指针，等价于*Koishi::color|
-|Koishi::lcolor|颜色列表，等价于std::vector<Koishi::color>|
-|Koishi::llcolor|颜色表，等价于std::vector<Koishi::lcolor>|
-|Koishi::ppoint|坐标点指针，等价于*Koishi::point|
-|Koishi::psize|尺寸指针，等价于*Koishi::size|
-|Koishi::matrix|像素矩阵类，KoishiEx处理图片和画布的基本类，包含一个颜色数组的首地址和颜色数，以及画布长和宽|
-|Koishi::palette|调色板类，KoishiEx处理含有调色板数据的IMG时使用的类，包含一个颜色表|
-|Koishi::IMGindex|IMG索引项类，IMG文件位于NPK头部、与IMG本身无关信息（包括IMG在NPK的位置，大小以及路径名）|
-|Koishi::PICinfo|图片帧索引项类，IMG文件内部图片帧信息|
-|Koishi::DDSinfo|DDS图片索引项类，版本V5的IMG文件内部的DDS图片信息|
-|Koishi::IMGcontent|IMG索引项列表，等价于vector<Koishi::IMGindex>，每个NPK均含有一个IMG索引项列表|
-|Koishi::IMGlist|IMG对象列表，等价于vector<Koishi::IMGobject>，不建议使用|
-|Koishi::PIClist|图片帧索引列表，等价于vector<Koishi::PICinfo>，每个IMG均包含一个图片帧索引列表|
-|Koishi::DDSlist|DDS图片索引列表，等价于vector<Koishi::DDSinfo>，每个V5的IMG均包含一个图片帧索引列表|
+　　KoishiEx辅助类是本代码库用于辅助基础类进行工作的数据类型，但实际操作时也将用到他们，包括stream、color、colorHSV、point、size、matrix、palette、IMGindex、PICinfo和DDSinfo。
+<br/>　　KoishiEx衍生类是通过辅助类与某些指针和泛型构成的数据类型，包括pstream、pcolor、ppoint、psize、lcolor、llcolor、IMGcontent、PIClist和DDSlist等。
+<br/>　　KoishiEx辅助类和衍生类的相关介绍参见[KoishiEx辅助类和衍生类](KoishiEx辅助类和衍生类)页面。
+
 
 # 范例列表
