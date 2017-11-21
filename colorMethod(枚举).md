@@ -27,7 +27,7 @@
 |SOFTLIGHT|11|柔光，混合方式:b<0.5时，m(a,b)=2ab+a²(1-2b)；否则m(a,b)=2a(1-b)+√a(2b-1)。|
 |VIVIDLIGHT|12|亮光，混合方式:b<0.5时，m(a,b)=(a-1)/2b+1；否则m(a,b)=a/2(1-b)。|
 |LINEARLIGHT|13|线性光，混合方式:m(a,b)=a+2b-1。|
-|PINLIGHT|14|点光，混合方式:b<0.5时，m(a,b)=MIN(a,2*b)；否则m(a,b)=MIN(a,2*b-1)。|
+|PINLIGHT|14|点光，混合方式:b<0.5时，m(a,b)=MIN(a,2b)；否则m(a,b)=MIN(a,2b-1)。|
 |HARDMIX|15|实色混合，混合方式:a+b≥1时，m(a,b)=1，否则为0。|
 |DIFFER|16|差值，混合方式:m(a,b)=│a-b│。|
 |EXCLUSION|17|排除，混合方式:m(a,b)=a+b-2ab。|
