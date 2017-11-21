@@ -20,5 +20,9 @@
 <br/><code>　　　　a = val;</code>
 <br/><code>　　}</code>
 <br/>
-<br/>　　注意，该声明方法不适用于未进行重命名的指针，例如char*，若需要用该声明方法声明一个指针，则应该先用typedef将指针重命名。
+<br/>　　注意，该声明方法不适用于未进行重命名的指针，例如char*，若需要用该声明方法声明一个指针，则应该先用typedef将指针重命名，例如：
+<br/>
+<br/><code>typedef char *pchar;</code>
+<br/><code>declare_basefun(a,pchar);{</code>
+<br/>
 <br/>　　KoishiEx库中较为简单的辅助类都以这种方式进行成员属性的声明，包括[color](color类)、[point](point类)、[size](size类)、[IMGindex](IMGindex类)、[PICinfo](PICinfo类)和[DDSinfo](DDSinfo类)。
