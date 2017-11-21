@@ -11,4 +11,4 @@
 <br/><code>　　printf("Out of range!");</code>
 <br/>
 ### 参见
-　　[NPKobject类](NPKobject类)、[content](content(NPKobject类成员属性))、[data1](data1(NPKobject类成员属性))。
+　　[NPKobject类](NPKobject类)、[content](content(NPKobject类成员属性))。
