@@ -3,7 +3,7 @@
 <br/><code>└enum colorFormat;</code>
 ### 描述
 　　该枚举表示图片型索引项采用的颜色格式(或数据格式)，用于PICinfo对应的图片数据格式和颜色转换。
-<br/>PICinfo里包含一个colorFormat类型的属性PICinfo::format，在对IMG文件进行提取时，会识别其图片型索引项中表示颜色格式的字节并将其存储为PICinfo类里的format属性，并作为该图片型索引项的类型：
+<br/>　　PICinfo里包含一个colorFormat类型的属性PICinfo::format，在对IMG文件进行提取时，会识别其图片型索引项中表示颜色格式的字节并将其存储为PICinfo类里的format属性，并作为该图片型索引项的类型：
 <br/>　　如果是等于LINK(0x11)，说明该索引项是指向型索引项；
 <br/>　　如果是大于LINK，说明该索引项采用DDS引用形式，包括DXT1、3、5；
 <br/>　　如果是小于LINK，说明该索引项是普通图片索引项，包括ARGB1555、ARGB4444、ARGB8888三种颜色格式。
