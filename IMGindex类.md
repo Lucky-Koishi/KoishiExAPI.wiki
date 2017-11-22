@@ -23,8 +23,12 @@
 |保护||Koishi::b32 [IMGindex::imgoffset](imgoffset(IMGindex类成员属性))|索引项对应的IMG文件的在NPK文件内部的地址偏移量，该属性使用[declare_basefun宏](declare_basefun(宏定义))声明。|
 |保护||Koishi::b32 [IMGindex::imgsize](imgsize(IMGindex类成员属性))|索引项对应的IMG文件大小，该属性使用declare_basefun宏声明。|
 |保护||Koishi::str [IMGindex::imgname](imgname(IMGindex类成员属性))|索引项对应的IMG文件全路径(已进行解密)，该属性使用declare_basefun宏声明。|
+
 ### 成员函数
 
 |访问权限|修饰符|函数名|说明|
 |-|-|-|-|
 |公开||[IMGindex::IMGindex(...)](IMGindex(IMGindex类构造函数))|构造函数。|
+
+### 参见
+　　[NPKobject类](NPKobject类)、[IMGobject类](IMGobject类)、[content](content(NPKobject类成员属性))。
