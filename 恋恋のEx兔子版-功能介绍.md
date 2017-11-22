@@ -30,3 +30,4 @@
 # 小伙伴们的工具
 * [纸娃娃系统](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/%E7%BA%B8%E5%A8%83%E5%A8%83%E7%B3%BB%E7%BB%9F)
 * IMG定位器
+* [NPK辞典](NPK辞典)
