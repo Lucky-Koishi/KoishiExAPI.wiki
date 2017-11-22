@@ -12,7 +12,7 @@
 * 非条目行的内容随意，但是**不得出现半角逗号**(可用全角逗号)。例如：
 <br/>　　以下为女格斗家时装NPK文件。
 <br/>　　该辞典文件为@笨蛋琪露诺 进行编写。
-# 编写注意事项：
+# 编写注意事项
 * 有关条目的解释要尽可能清晰、到位，并在基础上尽可能简洁，便于检索。例如下面的写法是不被建议的：
 <br/>　　sprite_character_gunner_effect_cutin.NPK,二觉              ---没有说清是哪个职业的
 <br/>　　sprite_character_mage_equipment_avatar_belt.NPK,腰部       ---跟上面的同理
