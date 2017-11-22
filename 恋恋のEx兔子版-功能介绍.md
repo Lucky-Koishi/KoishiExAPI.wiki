@@ -28,7 +28,7 @@
 # 贴图拼合
 * 贴图拼合功能使用
 # 软件设置
-* [设置](软件设置)
+* [设置](本地设置)
 * 打开WIKI界面
 # 小伙伴们的工具
 * [纸娃娃系统](https://github.com/Lucky-Koishi/KoishiExAPI/wiki/%E7%BA%B8%E5%A8%83%E5%A8%83%E7%B3%BB%E7%BB%9F)
