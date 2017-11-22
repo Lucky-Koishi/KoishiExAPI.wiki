@@ -8,7 +8,7 @@
 <br/>　　sprite_character_fighter_equipment_avatar_belt.NPK,女格斗家时装腰带
 <br/>　　sprite_character_fighter_atequipment_avatar_pants.NPK,女格斗家时装下装
 ### 非条目行
-* 非条目行为辞典的其他内容，EX软件在读取该文件时会无视这一行，因此费条目行可以用做注释，或者留一些您自己的信息等；
+* 非条目行为辞典的其他内容，EX软件在读取该文件时会无视这一行，因此非条目行可以用做注释，或者留一些您自己的信息等；
 * 非条目行的内容随意，但是**不得出现半角逗号**(可用全角逗号)。例如：
 <br/>　　以下为女格斗家时装NPK文件。
 <br/>　　该辞典文件为@笨蛋琪露诺 进行编写。
