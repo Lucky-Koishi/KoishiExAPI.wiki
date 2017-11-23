@@ -3,12 +3,28 @@
 <br/><code>└class IMGobject;</code>
 ### 描述
 　　IMGobject对象允许您将本地IMG文件进行解析和修改，目前支持的版本有2、4、5和6，解析后的结果会保存在IMGobject的结构中。通过IMGobject对象，您可以得知其包含的图片信息（图片型索引项）以及提取图像数据；若IMG的版本是4或6，您也可以得知其调色板相关信息；若IMG的版本是5，您也可以得知其包含的DDS索引信息和图片信息；您还可以使用已有的贴图数据等信息，对IMG文件进行更改。
+<br/>　　例如，以下代码用于提取已知IMG文件内的贴图为PNG图像：
 <br/>
 <br/><code>IMGobject io("demo.img");</code>
 <br/><code>matrix mat;</code>
 <br/><code>if(io.indexCount > 4){</code>
 <br/><code>　　io.PICextract(4, mat); // 提取IMG的第四帧贴图</code>
 <br/><code>　　mat.makePNG("4th_frame_of_demo.png"); //将贴图保存为PNG文件</code>
+<br/><code>}</code>
+<br/>
+<br/>　　又例如，以下代码用于新建一个V4版本的IMG文件，并尝试向其中插入一个PNG贴图；值得注意的是V4版本的IMG在进行贴图插入操作时，需要进行预处理工作，例如扩充调色板容量等：
+<br/>
+<br/><code>IMGobject io;</code>
+<br/><code>matrix mat;</code>
+<br/><code>stream s; //插入贴图操作需要的数据流</code>
+<br/><code>PICinfo pi; //插入贴图操作需要的图片型索引项</code>
+<br/><code>io.Create(V4);</code>
+<br/><code>mat.loadPNG("bunny.png");</code>
+<br/><code>if(!io.PICprogress(mat, s, pi)) //图像预处理，并生成贴图需要的索引项和数据流</code>
+<br/><code>　　printf("Not enough size for palette.");</code>
+<br/><code>else{</code>
+<br/><code>　　io.PICpush(pi, s); //将贴图插入到IMG中</code>
+<br/><code>　　io.SaveFile("myBunny.img");//保存IMG文件</code>
 <br/><code>}</code>
 <br/>
 <br/>　　IMG文件是整个EX系统的核心，具有最为复杂的结构和操作方式，其操作方式严格依赖于IMG文件的版本；所幸，IMGobject类的大部分函数都可以对当前的IMG文件的版本进行识别并根据版本的不同进行不同的工作，但**函数执行不一定全部成功，因此在调用该类大部分函数时，应尽量对函数执行情况进行判断，确保函数执行成功时再进行后续工作。**
