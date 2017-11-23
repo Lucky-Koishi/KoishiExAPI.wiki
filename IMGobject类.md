@@ -2,7 +2,7 @@
 <code>namespace Koishi;</code>
 <br/><code>└class IMGobject;</code>
 ### 描述
-　　IMGobject对象允许您将本地IMG文件进行解析和修改，目前支持的版本有2、4、5和6，解析后的结果会保存在IMGobject的结构中。通过IMGobject对象，您可以得知其包含的图片信息（图片型索引项）以及提取图像数据；若IMG的版本是4或6，您也可以得知其调色板相关信息；若IMG的版本是5，您也可以得知其包含的DDS索引信息和图片信息。
+　　IMGobject对象允许您将本地IMG文件进行解析和修改，目前支持的版本有2、4、5和6，解析后的结果会保存在IMGobject的结构中。通过IMGobject对象，您可以得知其包含的图片信息（图片型索引项）以及提取图像数据；若IMG的版本是4或6，您也可以得知其调色板相关信息；若IMG的版本是5，您也可以得知其包含的DDS索引信息和图片信息；您还可以使用已有的贴图数据等信息，对IMG文件进行更改。
 <br/>
 <br/><code>IMGobject io("demo.img");</code>
 <br/><code>matrix mat;</code>
