@@ -34,21 +34,21 @@
 
 |访问权限|修饰符|变量名|说明|
 |-|-|-|-|
-|公开||Koishi::IMGversion [IMGobject::version](version(IMGobject类成员属性))|IMG文件的版本。|
-|公开||Koishi::IMGindex *[IMGobject::derived](derived(IMGobject类成员属性))|当该IMGobject对象由NPKobject对象进行IMG提取得到，该指针指向NPKobject对象内该IMG对应的索引项；否则为NULL。|
-|公开||Koishi::b32 [IMGobject::indexCount](indexCount(IMGobject类成员属性))|包含图像型索引项的个数(帧数)。|
-|公开||Koishi::b32 [IMGobject::indexSize](indexSize(IMGobject类成员属性))|包含图像型索引表的大小。|
-|公开||Koishi::palette [IMGobject::paletteData](paletteData(IMGobject类成员属性))|V4、V5、V6有效，调色板数据。|
-|公开||Koishi::b32 [IMGobject::V5_totalLength](V5_totalLength(IMGobject类成员属性))|V5有效，IMG文件的大小。|
-|公开||Koishi::b32 [IMGobject::V5_DDSCount](V5_DDSCount(IMGobject类成员属性))|V5有效，包含的DDS索引项的个数。|
-|公开||Koishi::DDSlist [IMGobject::DDScontent](DDScontent(IMGobject类成员属性))|V5有效，DDS索引表(DDS索引项构成的数组)。|
-|公开||Koishi::PIClist [IMGobject::PICcontent](PICcontent(IMGobject类成员属性))|图像型索引表(图像型索引项构成的数组)。|
-|保护||Koishi::stream [IMGobject::data1](data1(IMGobject类成员属性))|第一缓冲区，存储IMG文件的头部数据，包括头部表示、版本、图像型索引项的个数和图像型索引项的大小。|
-|保护||Koishi::stream [IMGobject::data2](data2(IMGobject类成员属性))|第二缓冲区，V4、V5、V6有效，存储调色板数据。|
-|保护||Koishi::stream [IMGobject::data3](data3(IMGobject类成员属性))|第三缓冲区，V5有效，存储DDS索引表数据。|
-|保护||Koishi::stream [IMGobject::data4](data4(IMGobject类成员属性))|第四缓冲区，存储图片型索引表的数据。|
-|保护||Koishi::stream [IMGobject::data5](data5(IMGobject类成员属性))|第五缓冲区，V5有效，存储DDS图像数据。|
-|保护||Koishi::stream [IMGobject::data6](data6(IMGobject类成员属性))|第六缓冲区，V5有效，存储普通图像(包括位图和索引图)数据。|
+|公开||IMGversion [version](version(IMGobject类成员属性))|IMG文件的版本。|
+|公开||IMGindex *[derived](derived(IMGobject类成员属性))|当该IMGobject对象由NPKobject对象进行IMG提取得到，该指针指向NPKobject对象内该IMG对应的索引项；否则为NULL。|
+|公开||b32 [indexCount](indexCount(IMGobject类成员属性))|包含图像型索引项的个数(帧数)。|
+|公开||b32 [indexSize](indexSize(IMGobject类成员属性))|包含图像型索引表的大小。|
+|公开||palette [paletteData](paletteData(IMGobject类成员属性))|V4、V5、V6有效，调色板数据。|
+|公开||b32 [V5_totalLength](V5_totalLength(IMGobject类成员属性))|V5有效，IMG文件的大小。|
+|公开||b32 [V5_DDSCount](V5_DDSCount(IMGobject类成员属性))|V5有效，包含的DDS索引项的个数。|
+|公开||DDSlist [DDScontent](DDScontent(IMGobject类成员属性))|V5有效，DDS索引表(DDS索引项构成的数组)。|
+|公开||PIClist [PICcontent](PICcontent(IMGobject类成员属性))|图像型索引表(图像型索引项构成的数组)。|
+|保护||stream [data1](data1(IMGobject类成员属性))|第一缓冲区，存储IMG文件的头部数据，包括头部表示、版本、图像型索引项的个数和图像型索引项的大小。|
+|保护||stream [data2](data2(IMGobject类成员属性))|第二缓冲区，V4、V5、V6有效，存储调色板数据。|
+|保护||stream [data3](data3(IMGobject类成员属性))|第三缓冲区，V5有效，存储DDS索引表数据。|
+|保护||stream [data4](data4(IMGobject类成员属性))|第四缓冲区，存储图片型索引表的数据。|
+|保护||stream [data5](data5(IMGobject类成员属性))|第五缓冲区，V5有效，存储DDS图像数据。|
+|保护||stream [data6](data6(IMGobject类成员属性))|第六缓冲区，V5有效，存储普通图像(包括位图和索引图)数据。|
 ### 成员函数
 
 |访问权限|修饰符|函数名|说明|
