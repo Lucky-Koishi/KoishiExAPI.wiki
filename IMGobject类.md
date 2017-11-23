@@ -51,7 +51,7 @@
 |保护|stream [data6](data6(IMGobject类成员属性))|第六缓冲区，V5有效，存储普通图像(包括位图和索引图)数据。|
 ### 成员函数
 
-|访问权限|函数名|说明|
+|<font color="#FF0000">访问权限</font>访问权限|函数名|说明|
 |-|-|-|
 |公开|[IMGobject::IMGobject(...)](IMGobject(IMGobject类构造函数))|构造函数。|
 |公开|[IMGobject::~IMGobject(...)](~IMGobject(IMGobject类析构函数))|析构函数。|
