@@ -53,42 +53,42 @@
 
 |访问权限|函数名|说明|
 |-|-|-|
-|公开||[IMGobject::IMGobject(...)](IMGobject(IMGobject类构造函数))|构造函数。|
-|公开||[IMGobject::~IMGobject(...)](~IMGobject(IMGobject类析构函数))|析构函数。|
-|公开||bool [IMGobject::LoadFile(...)](LoadFile(IMGobject类成员函数))|从外部文件<br/>读取IMG数据。|
-|公开||bool [IMGobject::SaveFile(...)](SaveFile(IMGobject类成员函数))|存储为外部文件。|
-|公开||bool [IMGobject::Load(...)](Load(IMGobject类成员函数))|从数据流读取IMG数据。|
-|公开||bool [IMGobject::Make(...)](Make(IMGobject类成员函数))|将缓冲区的数据制作成数据流。|
-|公开||bool [IMGobject::Create(...)](Create(IMGobject类成员函数))|创建基于指定版本的空IMG数据。|
-|公开||bool [IMGobject::Release(...)](Release(IMGobject类成员函数))|释放当前IMG数据。|
-|公开||bool [IMGobject::GetPICInfo(...)](GetPICInfo(IMGobject类成员函数))|获得指定位置的图片型索引项。|
-|公开||bool [IMGobject::GetPICInfoOffset(...)](GetPICInfoOffset(IMGobject类成员函数))|获得指定位置的图像型索引项数据在第四缓冲区的起始位置。|
-|公开||bool [IMGobject::GetPICData(...)](GetPICData(IMGobject类成员函数))|获得指定位置的图片型索引项对应的图像数据。|
-|公开||bool [IMGobject::GetPICDataOffset(...)](GetPICDataOffset(IMGobject类成员函数))|获得指定位置的图片型索引项对应的图像数据在第六缓冲区的起始位置。|
-|公开||bool [IMGobject::GetDDSInfo(...)](GetDDSInfo(IMGobject类成员函数))|仅V5有效，获取指定位置的DDS索引项。|
-|公开||bool [IMGobject::GetDDSInfoOffset(...)](GetDDSInfoOffset(IMGobject类成员函数))|仅V5有效，获得指定位置的DDS索引项数据在第三缓冲区的起始位置。|
-|公开||bool [IMGobject::GetDDSData(...)](GetDDSData(IMGobject类成员函数))|仅V5有效，获得指定位置的DDS索引项对应的DDS贴图数据。|
-|公开||bool [IMGobject::GetDDSDataOffset(...)](GetDDSDataOffset(IMGobject类成员函数))|仅V5有效，获得指定位置的DDS索引项对应的DDS贴图数据在第五缓冲区的起始位置。|
-|公开||bool [IMGobject::SetPICInfoPara(...)](SetPICInfoPara(IMGobject类成员函数))|对指定图片型索引项中的某些数据进行设定。|
-|公开||bool [IMGobject::PICpush(...)](PICpush(IMGobject类成员函数))|给定图片型索引项和图片数据流，尝试向IMG文件末端插入该贴图。|
-|公开||bool [IMGobject::PICinsert(...)](PICinsert(IMGobject类成员函数))|给定图片型索引项和图片数据流，尝试向IMG文件中指定位置插入该贴图。|
-|公开||bool [IMGobject::PICremove(...)](PICremove(IMGobject类成员函数))|删除IMG文件中指定位置的贴图。|
-|公开||bool [IMGobject::PICreplace(...)](PICreplace(IMGobject类成员函数))|给定图片型索引项和图片数据流，尝试替换IMG文件中指定位置的贴图。|
-|公开||bool [IMGobject::PICextract(...)](PICextract(IMGobject类成员函数))|提取指定位置的贴图数据并将其转换为像素矩阵。|
-|公开||bool [IMGobject::PICpreprocess(...)](PICpreprocess(IMGobject类成员函数))|给定像素矩阵对IMG进行预处理，并生成适配该像素矩阵的图片型索引项和图片数据流。|
-|公开||bool [IMGobject::PICempty(...)](PICempty(IMGobject类成员函数))|隐藏指定位置的贴图。|
-|公开||bool [IMGobject::DDSpush(...)](DDSpush(IMGobject类成员函数))|仅V5有效，给定DDS索引项和DDS贴图数据流，尝试向IMG文件末端插入该DDS贴图。|
-|公开||bool [IMGobject::DDSinsert(...)](DDSinsert(IMGobject类成员函数))|仅V5有效，给定DDS索引项和DDS贴图数据流，尝试向IMG文件指定位置插入该DDS贴图。|
-|公开||bool [IMGobject::DDSremove(...)](DDSremove(IMGobject类成员函数))|仅V5有效，删除IMG文件中指定位置的DDS贴图。|
-|公开||bool [IMGobject::DDSreplace(...)](DDSreplace(IMGobject类成员函数))|仅V5有效，给定DDS索引项和DDS贴图数据流，尝试替换IMG文件中指定位置的DDS贴图。|
-|公开||bool [IMGobject::DDSextract(...)](DDSextract(IMGobject类成员函数))|仅V5有效，提取指定位置的DDS贴图数据并将其转换为像素矩阵。|
-|公开||bool [IMGobject::DDSpreprocess(...)](DDSpreprocess(IMGobject类成员函数))|给定像素矩阵对IMG进行预处理，并生成适配该像素矩阵的DDS索引项和DDS贴图数据流。|
-|公开||bool [IMGobject::CLRpush(...)](CLRpush(IMGobject类成员函数))|仅V4、V5、V6有效，向指定颜色方案(V4、V5默认为#0)末尾插入一个颜色数据。|
-|公开||bool [IMGobject::CLRinsert(...)](CLRinsert(IMGobject类成员函数))|仅V4、V5、V6有效，向指定颜色方案(V4、V5默认为#0)中指定位置插入一个颜色数据。|
-|公开||bool [IMGobject::CLRremove(...)](CLRremove(IMGobject类成员函数))|仅V4、V5、V6有效，删除指定颜色方案(V4、V5默认为#0)中指定位置的颜色数据。|
-|公开||bool [IMGobject::CLRreplace(...)](CLRreplace(IMGobject类成员函数))|仅V4、V5、V6有效，将指定颜色方案(V4、V5默认为#0)中指定位置的颜色数据替换为给定颜色数据。|
-|公开||bool [IMGobject::CLRnewPalette(...)](CLRnewPalette(IMGobject类成员函数))|仅V6有效，新增加一个颜色方案。|
-|公开||bool [IMGobject::ConvertTo(...)](ConvertTo(IMGobject类成员函数))|将当前IMG文件版本转换为其他版本。|
-|公开||Koishi::i32 [IMGobject::linkFind(...)](linkFind(IMGobject类成员函数))|寻找指向型索引项最终指向的帧号。|
-|公开||Koishi::b64 [IMGobject::getSize(...)](getSize(IMGobject类成员函数))|返回当期IMG文件的大小(六个缓冲区大小之和)。|
-|保护||Koishi::stream *[IMGobject::getData(...)](getData(IMGobject类成员函数))|根据标号返回缓冲区的地址。|
+|公开|[IMGobject::IMGobject(...)](IMGobject(IMGobject类构造函数))|构造函数。|
+|公开|[IMGobject::~IMGobject(...)](~IMGobject(IMGobject类析构函数))|析构函数。|
+|公开|bool [IMGobject::LoadFile(...)](LoadFile(IMGobject类成员函数))|从外部文件<br/>读取IMG数据。|
+|公开|bool [IMGobject::SaveFile(...)](SaveFile(IMGobject类成员函数))|存储为外部文件。|
+|公开|bool [IMGobject::Load(...)](Load(IMGobject类成员函数))|从数据流读取IMG数据。|
+|公开|bool [IMGobject::Make(...)](Make(IMGobject类成员函数))|将缓冲区的数据制作成数据流。|
+|公开|bool [IMGobject::Create(...)](Create(IMGobject类成员函数))|创建基于指定版本的空IMG数据。|
+|公开|bool [IMGobject::Release(...)](Release(IMGobject类成员函数))|释放当前IMG数据。|
+|公开|bool [IMGobject::GetPICInfo(...)](GetPICInfo(IMGobject类成员函数))|获得指定位置的图片型索引项。|
+|公开|bool [IMGobject::GetPICInfoOffset(...)](GetPICInfoOffset(IMGobject类成员函数))|获得指定位置的图像型索引项数据在第四缓冲区的起始位置。|
+|公开|bool [IMGobject::GetPICData(...)](GetPICData(IMGobject类成员函数))|获得指定位置的图片型索引项对应的图像数据。|
+|公开|bool [IMGobject::GetPICDataOffset(...)](GetPICDataOffset(IMGobject类成员函数))|获得指定位置的图片型索引项对应的图像数据在第六缓冲区的起始位置。|
+|公开|bool [IMGobject::GetDDSInfo(...)](GetDDSInfo(IMGobject类成员函数))|仅V5有效，获取指定位置的DDS索引项。|
+|公开|bool [IMGobject::GetDDSInfoOffset(...)](GetDDSInfoOffset(IMGobject类成员函数))|仅V5有效，获得指定位置的DDS索引项数据在第三缓冲区的起始位置。|
+|公开|bool [IMGobject::GetDDSData(...)](GetDDSData(IMGobject类成员函数))|仅V5有效，获得指定位置的DDS索引项对应的DDS贴图数据。|
+|公开|bool [IMGobject::GetDDSDataOffset(...)](GetDDSDataOffset(IMGobject类成员函数))|仅V5有效，获得指定位置的DDS索引项对应的DDS贴图数据在第五缓冲区的起始位置。|
+|公开|bool [IMGobject::SetPICInfoPara(...)](SetPICInfoPara(IMGobject类成员函数))|对指定图片型索引项中的某些数据进行设定。|
+|公开|bool [IMGobject::PICpush(...)](PICpush(IMGobject类成员函数))|给定图片型索引项和图片数据流，尝试向IMG文件末端插入该贴图。|
+|公开|bool [IMGobject::PICinsert(...)](PICinsert(IMGobject类成员函数))|给定图片型索引项和图片数据流，尝试向IMG文件中指定位置插入该贴图。|
+|公开|bool [IMGobject::PICremove(...)](PICremove(IMGobject类成员函数))|删除IMG文件中指定位置的贴图。|
+|公开|bool [IMGobject::PICreplace(...)](PICreplace(IMGobject类成员函数))|给定图片型索引项和图片数据流，尝试替换IMG文件中指定位置的贴图。|
+|公开|bool [IMGobject::PICextract(...)](PICextract(IMGobject类成员函数))|提取指定位置的贴图数据并将其转换为像素矩阵。|
+|公开|bool [IMGobject::PICpreprocess(...)](PICpreprocess(IMGobject类成员函数))|给定像素矩阵对IMG进行预处理，并生成适配该像素矩阵的图片型索引项和图片数据流。|
+|公开|bool [IMGobject::PICempty(...)](PICempty(IMGobject类成员函数))|隐藏指定位置的贴图。|
+|公开|bool [IMGobject::DDSpush(...)](DDSpush(IMGobject类成员函数))|仅V5有效，给定DDS索引项和DDS贴图数据流，尝试向IMG文件末端插入该DDS贴图。|
+|公开|bool [IMGobject::DDSinsert(...)](DDSinsert(IMGobject类成员函数))|仅V5有效，给定DDS索引项和DDS贴图数据流，尝试向IMG文件指定位置插入该DDS贴图。|
+|公开|bool [IMGobject::DDSremove(...)](DDSremove(IMGobject类成员函数))|仅V5有效，删除IMG文件中指定位置的DDS贴图。|
+|公开|bool [IMGobject::DDSreplace(...)](DDSreplace(IMGobject类成员函数))|仅V5有效，给定DDS索引项和DDS贴图数据流，尝试替换IMG文件中指定位置的DDS贴图。|
+|公开|bool [IMGobject::DDSextract(...)](DDSextract(IMGobject类成员函数))|仅V5有效，提取指定位置的DDS贴图数据并将其转换为像素矩阵。|
+|公开|bool [IMGobject::DDSpreprocess(...)](DDSpreprocess(IMGobject类成员函数))|给定像素矩阵对IMG进行预处理，并生成适配该像素矩阵的DDS索引项和DDS贴图数据流。|
+|公开|bool [IMGobject::CLRpush(...)](CLRpush(IMGobject类成员函数))|仅V4、V5、V6有效，向指定颜色方案(V4、V5默认为#0)末尾插入一个颜色数据。|
+|公开|bool [IMGobject::CLRinsert(...)](CLRinsert(IMGobject类成员函数))|仅V4、V5、V6有效，向指定颜色方案(V4、V5默认为#0)中指定位置插入一个颜色数据。|
+|公开|bool [IMGobject::CLRremove(...)](CLRremove(IMGobject类成员函数))|仅V4、V5、V6有效，删除指定颜色方案(V4、V5默认为#0)中指定位置的颜色数据。|
+|公开|bool [IMGobject::CLRreplace(...)](CLRreplace(IMGobject类成员函数))|仅V4、V5、V6有效，将指定颜色方案(V4、V5默认为#0)中指定位置的颜色数据替换为给定颜色数据。|
+|公开|bool [IMGobject::CLRnewPalette(...)](CLRnewPalette(IMGobject类成员函数))|仅V6有效，新增加一个颜色方案。|
+|公开|bool [IMGobject::ConvertTo(...)](ConvertTo(IMGobject类成员函数))|将当前IMG文件版本转换为其他版本。|
+|公开|Koishi::i32 [IMGobject::linkFind(...)](linkFind(IMGobject类成员函数))|寻找指向型索引项最终指向的帧号。|
+|公开|Koishi::b64 [IMGobject::getSize(...)](getSize(IMGobject类成员函数))|返回当期IMG文件的大小(六个缓冲区大小之和)。|
+|保护|Koishi::stream *[IMGobject::getData(...)](getData(IMGobject类成员函数))|根据标号返回缓冲区的地址。|
