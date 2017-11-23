@@ -19,21 +19,21 @@
 |访问权限|函数名|说明|
 |-|-|-|
 |公开|[NPKobject(...)](NPKobject(NPKobject类构造函数))|构造函数。|
-|公开|bool [load(...)](load(NPKobject类成员函数))|尝试从数据流中按NPK文件格式解析，为缓冲区申请内存并植入数据流。|
-|公开|bool [make(...)](make(NPKobject类成员函数))|将对象中4个缓冲区重新整合成一个数据流。|
-|公开|bool [loadFile(...)](loadFile(NPKobject类成员函数))|尝试从文件中按NPK文件格式解析，为缓冲区申请内存并植入数据流。|
-|公开|bool [saveFile(...)](saveFile(NPKobject类成员函数))|根据自身属性和缓冲区整合成一个数据流并存储为文件。|
-|公开|bool [create(...)](create(NPKobject类成员函数))|建立一个空的NPK文件，并更新缓冲区。|
-|公开|bool [release(...)](release(NPKobject类成员函数))|清除自身数据，释放缓冲区内存。|
-|公开|bool [loadIndex(...)](loadIndex(NPKobject类成员函数))|尝试从文件中按NPK文件格式解析，但不会更新缓冲区，同时将各解析出的IMG文件的版本存入一个数组中。|
-|公开|bool [IMGpush(...)](IMGpush(NPKobject类成员函数))|尝试在IMG列表最后插入一个IMG文件。|
-|公开|bool [IMGinsert(...)](IMGinsert(NPKobject类成员函数))|尝试在IMG列表指定位置插入一个IMG文件。|
-|公开|bool [IMGremove(...)](IMGremove(NPKobject类成员函数))|尝试删除IMG列表中指定位置的IMG文件。|
-|公开|bool [IMGreplace(...)](IMGreplace(NPKobject类成员函数))|尝试将IMG列表中指定位置的IMG文件替换为其他IMG文件。|
-|公开|bool [IMGrename(...)](IMGrename(NPKobject类成员函数))|尝试将IMG列表中指定位置的IMG文件的全路径进行重命名。|
-|公开|pstream [getData(...)](getData(NPKobject类成员函数))|获取缓冲区指针。|
-|公开|b64 [getSize(...)](getSize(NPKobject类成员函数)) const|获取NPK文件的大小。|
-|公开|bool [IMGextract(...)](IMGextract(NPKobject类成员函数))|尝试将IMG列表中指定位置的IMG进行重解析并赋给一个IMGobject对象。|
-|公开|bool [IMGfind(...)](IMGfind(NPKobject类成员函数))|尝试查找IMG索引表中第一个全路径中包含给定关键字的IMG文件。|
-|公开|bool [extractIMGFile(...)](extractIMGFile(NPKobject类成员函数))|尝试将IMG列表中指定位置的IMG提取出一个单独的文件，该函数不会解析该IMG文件是否有效。|
+|公开|bool　[load(...)](load(NPKobject类成员函数))|尝试从数据流中按NPK文件格式解析，为缓冲区申请内存并植入数据流。|
+|公开|bool　[make(...)](make(NPKobject类成员函数))|将对象中4个缓冲区重新整合成一个数据流。|
+|公开|bool　[loadFile(...)](loadFile(NPKobject类成员函数))|尝试从文件中按NPK文件格式解析，为缓冲区申请内存并植入数据流。|
+|公开|bool　[saveFile(...)](saveFile(NPKobject类成员函数))|根据自身属性和缓冲区整合成一个数据流并存储为文件。|
+|公开|bool　[create(...)](create(NPKobject类成员函数))|建立一个空的NPK文件，并更新缓冲区。|
+|公开|bool　[release(...)](release(NPKobject类成员函数))|清除自身数据，释放缓冲区内存。|
+|公开|bool　[loadIndex(...)](loadIndex(NPKobject类成员函数))|尝试从文件中按NPK文件格式解析，但不会更新缓冲区，同时将各解析出的IMG文件的版本存入一个数组中。|
+|公开|bool　[IMGpush(...)](IMGpush(NPKobject类成员函数))|尝试在IMG列表最后插入一个IMG文件。|
+|公开|bool　[IMGinsert(...)](IMGinsert(NPKobject类成员函数))|尝试在IMG列表指定位置插入一个IMG文件。|
+|公开|bool　[IMGremove(...)](IMGremove(NPKobject类成员函数))|尝试删除IMG列表中指定位置的IMG文件。|
+|公开|bool　[IMGreplace(...)](IMGreplace(NPKobject类成员函数))|尝试将IMG列表中指定位置的IMG文件替换为其他IMG文件。|
+|公开|bool　[IMGrename(...)](IMGrename(NPKobject类成员函数))|尝试将IMG列表中指定位置的IMG文件的全路径进行重命名。|
+|公开|pstream　[getData(...)](getData(NPKobject类成员函数))|获取缓冲区指针。|
+|公开|b64　[getSize(...)](getSize(NPKobject类成员函数)) const|获取NPK文件的大小。|
+|公开|bool　[IMGextract(...)](IMGextract(NPKobject类成员函数))|尝试将IMG列表中指定位置的IMG进行重解析并赋给一个IMGobject对象。|
+|公开|bool　[IMGfind(...)](IMGfind(NPKobject类成员函数))|尝试查找IMG索引表中第一个全路径中包含给定关键字的IMG文件。|
+|公开|bool　[extractIMGFile(...)](extractIMGFile(NPKobject类成员函数))|尝试将IMG列表中指定位置的IMG提取出一个单独的文件，该函数不会解析该IMG文件是否有效。|
 |保护|bool [invoke(...)](invoke(NPKobject类成员函数))|(不建议使用)通过命令码对NPK进行操作。|
