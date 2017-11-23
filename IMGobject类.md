@@ -89,6 +89,6 @@
 |公开|bool [CLRreplace(...)](CLRreplace(IMGobject类成员函数))|仅V4、V5、V6有效，将指定颜色方案(V4、V5默认为#0)中指定位置的颜色数据替换为给定颜色数据。|
 |公开|bool [CLRnewPalette(...)](CLRnewPalette(IMGobject类成员函数))|仅V6有效，新增加一个颜色方案。|
 |公开|bool [ConvertTo(...)](ConvertTo(IMGobject类成员函数))|将当前IMG文件版本转换为其他版本。|
-|公开|Koishi::i32 [linkFind(...)](linkFind(IMGobject类成员函数))|寻找指向型索引项最终指向的帧号。|
-|公开|Koishi::b64 [getSize(...)](getSize(IMGobject类成员函数))|返回当期IMG文件的大小(六个缓冲区大小之和)。|
-|保护|Koishi::stream *[getData(...)](getData(IMGobject类成员函数))|根据标号返回缓冲区的地址。|
+|公开|i32 [linkFind(...)](linkFind(IMGobject类成员函数))|寻找指向型索引项最终指向的帧号。|
+|公开|b64 [getSize(...)](getSize(IMGobject类成员函数))|返回当期IMG文件的大小(六个缓冲区大小之和)。|
+|保护|stream *[getData(...)](getData(IMGobject类成员函数))|根据标号返回缓冲区的地址。|
