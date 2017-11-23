@@ -53,8 +53,8 @@
 
 |访问权限|修饰符|函数名|说明|
 |-|-|-|-|
-|公开||[IMGobject::IMGobject(...)](NPKobject(IMGobject类构造函数))|构造函数。|
-|公开||[IMGobject::~IMGobject(...)](NPKobject(IMGobject类析构函数))|析构函数。|
+|公开||[IMGobject::IMGobject(...)](IMGobject(IMGobject类构造函数))|构造函数。|
+|公开||[IMGobject::~IMGobject(...)](~IMGobject(IMGobject类析构函数))|析构函数。|
 |公开||bool [IMGobject::LoadFile(...)](LoadFile(IMGobject类成员函数))|从外部文件读取IMG数据。|
 |公开||bool [IMGobject::SaveFile(...)](SaveFile(IMGobject类成员函数))|存储为外部文件。|
 |公开||bool [IMGobject::Load(...)](Load(IMGobject类成员函数))|从数据流读取IMG数据。|
