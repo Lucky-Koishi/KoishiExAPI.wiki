@@ -11,3 +11,5 @@
 　　该功能仅能在拼合模式中使用，可以根据每个IMG的路径名最后部分进行装扮名分析，然后根据拼合顺序计算权重，然后自动进行排序。
 * 右键点击任意IMG文件；
 * 点击“按IMG装扮名自动排序”。
+<br/>![1](https://lucky-koishi.github.io/WIKI_PIC/QQ截图20171123214018.jpg)
+![2](https://lucky-koishi.github.io/WIKI_PIC/QQ截图20171123214037.jpg)
