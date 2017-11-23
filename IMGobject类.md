@@ -3,6 +3,14 @@
 <br/><code>└class IMGobject;</code>
 ### 描述
 　　IMGobject对象允许您将本地IMG文件进行解析和修改，目前支持的版本有2、4、5和6，解析后的结果会保存在IMGobject的结构中。通过IMGobject对象，您可以得知其包含的图片信息（图片型索引项）以及提取图像数据；若IMG的版本是4或6，您也可以得知其调色板相关信息；若IMG的版本是5，您也可以得知其包含的DDS索引信息和图片信息。
+<br/>
+<br/><code>IMGobject io("demo.img");</code>
+<br/><code>matrix mat;</code>
+<br/><code>if(io.indexCount > 4){</code>
+<br/><code>　　io.PICextract(4, mat); // 提取IMG的第四帧贴图</code>
+<br/><code>　　mat.makePNG("4th_frame_of_demo.png"); //将贴图保存为PNG文件</code>
+<br/><code>}</code>
+<br/>
 <br/>　　IMG文件是整个EX系统的核心，具有最为复杂的结构和操作方式，其操作方式严格依赖于IMG文件的版本；所幸，IMGobject类的大部分函数都可以对当前的IMG文件的版本进行识别并根据版本的不同进行不同的工作，但函数执行不一定全部成功，因此在调用该类大部分函数时，应尽量对函数执行情况进行判断，确保函数执行成功时再进行后续工作。
 <br/>　　IMGobject类包含多种属性，有的属性只有在特定的版本有意义并被赋值，而在其他版本没有意义————尽管该属性仍然可以被有意义地赋值，例如IMGobject::V5_totalLength属性，在V5中表示该IMG的总长度，在其他版本没有意义（但是依然可以使用“总长度”来对其进行赋值，所以为了声明其仅在V5有效，才在标识符前加上V5_的前缀）。
 <br/>　　每个IMGobject对象均包含6个缓冲区（类似于NPKobject对象的4个缓冲区），分别用于存储IMG首部数据、调色板数据、DDS索引项数据、图片型索引项数据、DDS图像数据、普通图像数据。值得注意的是根据IMG文件版本不同，所用到的缓冲区也是不同的，例如只有V5版本才能调用DDS索引项数据和DDS图像数据，因此如果您在处理非V5的IMG图像时试图访问这些缓冲区，运行时就会报错（因为没有为它们分配内存）。
@@ -31,40 +39,40 @@
 |-|-|-|-|
 |公开||[IMGobject::IMGobject(...)](NPKobject(IMGobject类构造函数))|构造函数。|
 |公开||[IMGobject::~IMGobject(...)](NPKobject(IMGobject类析构函数))|析构函数。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
-|公开|| [IMGobject::(...)]((IMGobject类成员函数))|。|
+|公开||bool [IMGobject::LoadFile(...)](LoadFile(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::SaveFile(...)](SaveFile(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::Load(...)](Load(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::Make(...)](Make(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::Create(...)](Create(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::Release(...)](Release(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::GetPICInfo(...)](GetPICInfo(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::GetPICInfoOffset(...)](GetPICInfoOffset(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::GetPICData(...)](GetPICData(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::GetPICDataOffset(...)](GetPICDataOffset(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::GetDDSInfo(...)](GetDDSInfo(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::GetDDSInfoOffset(...)](GetDDSInfoOffset(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::GetDDSData(...)](GetDDSData(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::GetDDSDataOffset(...)](GetDDSDataOffset(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::SetPICInfoPara(...)](SetPICInfoPara(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::PICpush(...)](PICpush(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::PICinsert(...)](PICinsert(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::PICremove(...)](PICremove(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::PICreplace(...)](PICreplace(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::PICextract(...)](PICextract(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::PICpreprocess(...)](PICpreprocess(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::PICempty(...)](PICempty(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::DDSpush(...)](DDSpush(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::DDSinsert(...)](DDSinsert(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::DDSremove(...)](DDSremove(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::DDSreplace(...)](DDSreplace(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::DDSextract(...)](DDSextract(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::DDSpreprocess(...)](DDSpreprocess(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::CLRpush(...)](CLRpush(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::CLRinsert(...)](CLRinsert(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::CLRremove(...)](CLRremove(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::CLRreplace(...)](CLRreplace(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::CLRnewPalette(...)](CLRnewPalette(IMGobject类成员函数))|。|
+|公开||bool [IMGobject::ConvertTo(...)](ConvertTo(IMGobject类成员函数))|。|
+|公开||Koishi::i32 [IMGobject::linkFind(...)](linkFind(IMGobject类成员函数))|。|
+|公开||Koishi::b64 [IMGobject::getSize(...)](getSize(IMGobject类成员函数))|。|
+|保护||Koishi::stream *[IMGobject::getData(...)](getData(IMGobject类成员函数))|。|
