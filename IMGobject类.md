@@ -39,7 +39,7 @@
 |公开|b32　[indexCount](indexCount(IMGobject类成员属性))|包含图像型索引项的个数(帧数)。|
 |公开|b32　[indexSize](indexSize(IMGobject类成员属性))|包含图像型索引表的大小。|
 |公开|palette　[paletteData](paletteData(IMGobject类成员属性))|V4、V5、V6有效，调色板数据。|
-|公开|b32　[V5_totalLength](V5_totalLength(IMGobject类成员属性))、|V5有效，IMG文件的大小。|
+|公开|b32　[V5_totalLength](V5_totalLength(IMGobject类成员属性))|V5有效，IMG文件的大小。|
 |公开|b32　[V5_DDSCount](V5_DDSCount(IMGobject类成员属性))|V5有效，包含的DDS索引项的个数。|
 |公开|DDSlist　[DDScontent](DDScontent(IMGobject类成员属性))|V5有效，DDS索引表(DDS索引项构成的数组)。|
 |公开|PIClist　[PICcontent](PICcontent(IMGobject类成员属性))|图像型索引表(图像型索引项构成的数组)。|
