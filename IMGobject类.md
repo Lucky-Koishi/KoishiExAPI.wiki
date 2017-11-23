@@ -1,0 +1,34 @@
+### 声明
+<code>namespace Koishi;</code>
+<br/><code>└class IMGobject;</code>
+### 描述
+　　IMGobject对象允许您将本地IMG文件进行解析和修改，目前支持的版本有2、4、5和6，解析后的结果会保存在IMGobject的结构中。通过IMGobject对象，您可以得知其包含的图片信息（图片型索引项）以及提取图像数据；若IMG的版本是4或6，您也可以得知其调色板相关信息；若IMG的版本是5，您也可以得知其包含的DDS索引信息和图片信息。
+　　IMG文件是整个EX系统的核心，具有最为复杂的结构和操作方式，其操作方式严格依赖于IMG文件的版本；所幸，IMGobject类的大部分函数都可以对当前的IMG文件的版本进行识别并根据版本的不同进行不同的工作，但函数执行不一定全部成功，因此在调用该类大部分函数时，应尽量对函数执行情况进行判断，确保函数执行成功时再进行后续工作。
+　　IMGobject类包含多种属性，有的属性只有在特定的版本有意义并被赋值，而在其他版本没有意义————尽管该属性仍然可以被有意义地赋值，例如IMGobject::V5_totalLength属性，在V5中表示该IMG的总长度，在其他版本没有意义（但是依然可以使用“总长度”来对其进行赋值，所以为了声明其仅在V5有效，才在标识符前加上V5_的前缀）。
+　　每个IMGobject对象均包含6个缓冲区（类似于NPKobject对象的4个缓冲区），分别用于存储IMG首部数据、调色板数据、DDS索引项数据、图片型索引项数据、DDS图像数据、普通图像数据。值得注意的是根据IMG文件版本不同，所用到的缓冲区也是不同的，例如只有V5版本才能调用DDS索引项数据和DDS图像数据，因此如果您在处理非V5的IMG图像时试图访问这些缓冲区，运行时就会报错（因为没有为它们分配内存）。
+### 成员属性
+
+|访问权限|修饰符|变量名|说明|
+|-|-|-|-|
+|公开||Koishi::IMGversion [IMGobject::version](version(IMGobject类成员属性))|IMG文件的版本。|
+|公开||Koishi::IMGindex *[IMGobject::derived](derived(IMGobject类成员属性))|当该IMGobject对象由NPKobject对象进行IMG提取得到，该指针指向NPKobject对象内该IMG对应的索引项；否则为NULL。|
+|公开||Koishi::b32 [IMGobject::indexCount](indexCount(IMGobject类成员属性))|包含图像型索引项的个数(帧数)。|
+|公开||Koishi::b32 [IMGobject::indexSize](indexSize(IMGobject类成员属性))|包含图像型索引表的大小。|
+|公开||Koishi::palette [IMGobject::paletteData](paletteData(IMGobject类成员属性))|V4、V5、V6有效，调色板数据。|
+|公开||Koishi::b32 [IMGobject::V5_totalLength](V5_totalLength(IMGobject类成员属性))|V5有效，IMG文件的大小。|
+|公开||Koishi::b32 [IMGobject::V5_DDSCount](V5_DDSCount(IMGobject类成员属性))|V5有效，包含的DDS索引项的个数。|
+|公开||Koishi::DDSlist [IMGobject::DDScontent](DDScontent(IMGobject类成员属性))|V5有效，DDS索引表(DDS索引项构成的数组)。|
+|公开||Koishi::PIClist [IMGobject::PICcontent](PICcontent(IMGobject类成员属性))|图像型索引表(图像型索引项构成的数组)。|
+|保护||Koishi::stream [IMGobject::data1](data1(IMGobject类成员属性))|第一缓冲区，存储IMG文件的头部数据，包括头部表示、版本、图像型索引项的个数和图像型索引项的大小。|
+|保护||Koishi::stream [IMGobject::data2](data2(IMGobject类成员属性))|第二缓冲区，V4、V5、V6有效，存储调色板数据。|
+|保护||Koishi::stream [IMGobject::data3](data3(IMGobject类成员属性))|第三缓冲区，V5有效，存储DDS索引表数据。|
+|保护||Koishi::stream [IMGobject::data4](data4(IMGobject类成员属性))|第四缓冲区，存储图片型索引表的数据。|
+|保护||Koishi::stream [IMGobject::data5](data5(IMGobject类成员属性))|第五缓冲区，V5有效，存储DDS图像数据。|
+|保护||Koishi::stream [IMGobject::data6](data6(IMGobject类成员属性))|第六缓冲区，V5有效，存储普通图像(包括位图和索引图)数据。|
+### 成员函数
+
+|访问权限|修饰符|函数名|说明|
+|-|-|-|-|
+|公开||[IMGobject::IMGobject(...)](NPKobject(IMGobject类构造函数))|构造函数。|
+|公开||bool [NPKobject::load(...)](load(IMGobject类成员函数))|尝试从数据流中按NPK文件格式解析，为缓冲区申请内存并植入数据流。|
+|公开||bool [NPKobject::make(...)](make(IMGobject类成员函数))|将对象中4个缓冲区重新整合成一个数据流。|
